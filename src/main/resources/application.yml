@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: PTIT_CNTT4_IT213_Session06_Exercise01
+
+  ai:
+    openai:
+      api-key: ${API_KEY}
+      base-url: ${BASE_URL}
+      chat:
+        model: gpt-4o-mini
+        temperature: 0.3
+
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/db_ai_cntt4_ss6_exercise1?createDatabaseIfNotExist=true
+    username: root
+    password: '12345$'
+
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+        format_sql: true
